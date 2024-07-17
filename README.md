@@ -17,4 +17,4 @@ Run all tests
 
 Running a specific test
     
-    npm test -- -t ""
+    npm test -- -t "CannotPickupWithoutArriving"
